@@ -15,13 +15,13 @@ I enjoy exploring how data and computation work in practice—from statistical i
 ## Projects
 
 - **[Keystride](https://github.com/neverwinter6/keystride)** — a paper-and-ink typing studio with 72 lessons across 12 programming languages.
-- **[Perennial](https://github.com/neverwinter6/coding-plant)** — an ASCII tree that grows while you code.
 - **[YouTube Focus](https://github.com/neverwinter6/youtube-focus)** — a userscript that hides Shorts, the sidebar, and autoplay.
 - **[Big Red Button](https://github.com/neverwinter6/big-red-button)** — a small site that serves a different informative article with each click.
-- **[bobOS](https://github.com/neverwinter6/bobOS)** — a browser-based operating-system experiment.
 
 ## Languages & tools
 
+![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=00599C)
+![R](https://img.shields.io/badge/R-18181b?style=flat-square&logo=r&logoColor=276DC3)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=3178C6)
 ![HTML](https://img.shields.io/badge/HTML-18181b?style=flat-square&logo=html5&logoColor=E34F26)

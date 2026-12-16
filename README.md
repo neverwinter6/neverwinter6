@@ -15,6 +15,7 @@ I enjoy exploring how data and computation work in practice—from statistical i
 ## Projects
 
 - **[Keystride](https://github.com/neverwinter6/keystride)** — a paper-and-ink typing studio with 72 lessons across 12 programming languages.
+- **[ZeroSumEval](https://github.com/neverwinter6/ZeroSumEval)** *(fork)* — a framework for pitting LLMs against each other in an evolving library of games.
 - **[YouTube Focus](https://github.com/neverwinter6/youtube-focus)** — a userscript that hides Shorts, the sidebar, and autoplay.
 - **[Big Red Button](https://github.com/neverwinter6/big-red-button)** — a small site that serves a different informative article with each click.
 

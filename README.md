@@ -19,6 +19,14 @@ I enjoy exploring how data and computation work in practice—from statistical i
 - **[YouTube Focus](https://github.com/neverwinter6/youtube-focus)** — a userscript that hides Shorts, the sidebar, and autoplay.
 - **[Big Red Button](https://github.com/neverwinter6/big-red-button)** — a small site that serves a different informative article with each click.
 
+## Open-source contributions
+
+A few contributions currently proposed upstream:
+
+- **[Add Werewolf/Mafia game](https://github.com/facebookresearch/ZeroSumEval/pull/14)** — new game proposal for ZeroSumEval *(open PR)*.
+- **[Add Legal Argument game](https://github.com/facebookresearch/ZeroSumEval/pull/13)** — new game proposal for ZeroSumEval *(open PR)*.
+- **[Add image smoke tests and README disclaimer](https://github.com/coder/images/pull/354)** — test and documentation improvements for Coder images *(open PR)*.
+
 ## Languages & tools
 
 ![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=00599C)
